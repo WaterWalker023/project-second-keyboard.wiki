@@ -1,5 +1,3 @@
-# Setting up your second keyboard
-
 first download the project you can do this in 2 ways
 
 1. (github) download the project with the cmd command git clone "https://github.com/WaterWalker023/project-second-keyboard.git" with this method you can do git pull later to update it
