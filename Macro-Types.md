@@ -8,7 +8,7 @@ every file follows the same format of
 5. third var
 6. ...
 
-
+***
 ### send keys
 ```
 send
@@ -21,7 +21,7 @@ send line 3 (string)
 send line 4 (string)
 ...
 ```
-
+***
 ### toggle shortcut
 ```
 toggle
@@ -32,6 +32,7 @@ send (string)
 
 toggle always send the first string first after restart
 
+***
 ### run program
 ```
 run
@@ -47,7 +48,7 @@ max: launch maximized
 
 hide: launch hidden
 
-
+***
 ### toggle program
 ```
 toggleapp
@@ -56,7 +57,7 @@ program path (string.exe)
 program path with launch parimters (string)
 
 ```
-
+***
 
 ### reload macroboards
 ```
@@ -64,12 +65,16 @@ reload
 ```
 restarts the macroboard program
 
+***
+
 ### tooltip
 ```
 tooltip
 
 show text as tooltip (string)
 ```
+
+***
 
 ### shutdown/restart computer
 ```
@@ -88,8 +93,11 @@ you can add numbers together so 4 + 2 = 6 which forces a reboot
 
 you need to press this hotkey twice to confirm
 
+***
+
 ### open website
 ```
+
 website
 
 link to website (string)
