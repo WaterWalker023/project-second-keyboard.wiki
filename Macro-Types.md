@@ -86,3 +86,11 @@ confirm tooltip (string)
 you can add numbers together so 4 + 2 = 6 which forces a reboot 
 
 you need to press this hotkey twice to confirm
+
+## shutdown/restart computer
+```
+website
+
+link to website (string)
+```
+can also be a html file on the computer
