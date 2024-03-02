@@ -6,7 +6,7 @@ A big thanks to
 
 [TaranHV](https://www.youtube.com/@TaranVH) for giving the idea of using luamacros for detecting the keyboard
 
-[me2d13](https://github.com/me2d13/luamacros) for making the luamacros
+[me2d13](https://github.com/me2d13/luamacros) for making luamacros
 
 [AutoHotKey](https://github.com/AutoHotkey/AutoHotkey)
 
