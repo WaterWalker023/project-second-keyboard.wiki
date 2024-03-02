@@ -62,6 +62,7 @@ program path with launch parimters (string)
 ```
 reload
 ```
+restarts the macroboard program
 
 ## tooltip
 ```
