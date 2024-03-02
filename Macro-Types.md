@@ -1,5 +1,7 @@
 ## formatting
 
+nameofkey.txt
+
 every file follows the same format of
 1. type of macro
 2. nothing yet (you can put some notes here)
