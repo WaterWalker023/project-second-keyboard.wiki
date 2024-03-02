@@ -87,7 +87,7 @@ you can add numbers together so 4 + 2 = 6 which forces a reboot
 
 you need to press this hotkey twice to confirm
 
-## shutdown/restart computer
+## open website
 ```
 website
 
