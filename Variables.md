@@ -189,4 +189,44 @@ _0_
 
 The full path and name of the folder designated to hold temporary files
 
-_0_
+_C:\Users\<UserName>\AppData\Local\Temp_
+
+
+***
+
+`%Computer Name%`
+
+The name of the computer as seen on the network.
+
+***
+
+`%ProgramFiles%`
+
+The Program Files directory 
+
+_C:\Program Files_
+
+
+***
+
+`%Desktop%`
+
+The full path and name of the folder containing the all-users desktop files
+
+_C:\Users\Public\Desktop_
+
+***
+
+`%StartMenu%`
+
+The full path and name of the folder containing the all-users desktop files
+
+_C:\Users\<UserName>\AppData\Roaming\Microsoft\Windows\Start Menu_
+
+***
+
+`%My Documents%`
+
+The full path and name of the folder containing the all-users desktop files
+
+_C:\Users\<UserName>\Documents_
