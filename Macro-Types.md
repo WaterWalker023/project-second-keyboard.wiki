@@ -17,6 +17,8 @@ send delay between lines (int)
 enter on line end (bool)
 send line 1 (string)
 send line 2 (string)
+send line 3 (string)
+send line 4 (string)
 ...
 ```
 
