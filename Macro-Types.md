@@ -1,5 +1,3 @@
-# macro types
-
 ## formatting
 
 every file follows the same format of
