@@ -1,4 +1,4 @@
-# here I documented every type of macro
+# macro types
 
 ## formatting
 
