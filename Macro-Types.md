@@ -22,17 +22,6 @@ send line 2 (string)
 ...
 ```
 
-## send keys
-```
-send
-
-send delay between lines (int)
-enter on line end (bool)
-send line 1 (string)
-send line 2 (string)
-...
-```
-
 ## toggle shortcut
 ```
 toggle
@@ -43,14 +32,13 @@ send (string)
 
 toggle always send the first string first after restart
 
-## run program/open website
+## run program
 ```
 run
 
-program path/website link (string)
+program path (string)
 folder where the program opens (string)
 min max hide
-
 ```
 
 min: launch minimized
