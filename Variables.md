@@ -7,13 +7,6 @@ example
 
 ***
 
-`%Clipboard%`
-
-your current clipboard only works with text
-
-
-***
-
 # open program
 
 ***
@@ -182,6 +175,12 @@ _enter_
 name of macro keyboard used
 
 _0_
+
+***
+
+`%Clipboard%`
+
+your current clipboard only works with text
 
 ***
 
