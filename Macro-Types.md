@@ -22,7 +22,7 @@ send line 2 (string)
 ...
 ```
 
-## toggle shortcut
+### toggle shortcut
 ```
 toggle
 
@@ -32,7 +32,7 @@ send (string)
 
 toggle always send the first string first after restart
 
-## run program
+### run program
 ```
 run
 
@@ -48,7 +48,7 @@ max: launch maximized
 hide: launch hidden
 
 
-## toggle program
+### toggle program
 ```
 toggleapp
 
@@ -58,20 +58,20 @@ program path with launch parimters (string)
 ```
 
 
-## reload macroboards
+### reload macroboards
 ```
 reload
 ```
 restarts the macroboard program
 
-## tooltip
+### tooltip
 ```
 tooltip
 
 show text as tooltip (string)
 ```
 
-## shutdown/restart computer
+### shutdown/restart computer
 ```
 shutdown
 
@@ -88,7 +88,7 @@ you can add numbers together so 4 + 2 = 6 which forces a reboot
 
 you need to press this hotkey twice to confirm
 
-## open website
+### open website
 ```
 website
 
