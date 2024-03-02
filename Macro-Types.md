@@ -59,14 +59,42 @@ max: launch maximized
 
 hide: launch hidden
 
+
+## toggle program
+```
+toggleapp
+
+program path (string.exe)
+program path with launch parimters (string)
+
+```
+
+
 ## reload macroboards
 ```
 reload
 ```
 
-## reload macroboards
+## tooltip
 ```
 tooltip
 
 show text as tooltip (string)
 ```
+
+## shutdown/restart computer
+```
+shutdown
+
+shutdown code (int)
+confirm tooltip (string)
+```
+0 = Logoff
+1 = Shutdown
+2 = Reboot
+4 = Force
+8 = Power down
+
+you can add numbers together so 4 + 2 = 6 which forces a reboot 
+
+you need to press this hotkey twice to confirm
